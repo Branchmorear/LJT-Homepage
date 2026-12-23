@@ -9,6 +9,12 @@ redirect_from:
 
 # Junteng Liu
 
+## Personal Details
+
+- **Name:** Junteng Liu
+- **Current Position:** First-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology
+- **Undergraduate Education:** Shanghai Jiao Tong University (graduated in June 2024)
+
 I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM truthfulness and Interpretability.
 
 ## Academic Background
@@ -56,7 +62,7 @@ My Ph.D. supervisor is Professor Junxian He, who also advised me during my under
 - **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023) — Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
 - **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023) — Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
-## Contact
+## Contact Information
 
 - **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub:** [Vicent0205](https://github.com/Vicent0205)
